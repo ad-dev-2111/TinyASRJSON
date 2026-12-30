@@ -1,0 +1,25 @@
+# Virtual environments
+.venv/
+venv/
+
+# Downloaded upstream repo & model checkpoints
+tinyasr_work/
+
+# Training / experiment outputs
+exp/
+dist/
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+*.egg-info/
+.coverage
+htmlcov/
+
+# OS / editor artifacts
+.DS_Store
+*.swp
+*.swo

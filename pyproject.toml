@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tinyasr-json"
+version = "0.1.0"
+description = "TinyASR inline-tagged entity/action transcription and JSON structuring pipeline"
+requires-python = ">=3.11"
+dependencies = [
+    "torch>=2.2",
+    "safetensors>=0.4",
+    "sentencepiece>=0.2",
+    "protobuf>=4.25",
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "soundfile>=0.12",
+    "lhotse>=1.24",
+    "huggingface_hub>=0.23",
+    "jsonschema>=4.20",
+    "tokenizers>=0.19",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

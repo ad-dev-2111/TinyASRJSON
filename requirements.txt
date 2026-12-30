@@ -1,0 +1,14 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+torch
+safetensors
+sentencepiece
+protobuf
+numpy
+scipy
+soundfile
+lhotse
+huggingface_hub
+pytest
+jsonschema
+tokenizers
